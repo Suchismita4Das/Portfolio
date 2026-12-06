@@ -1,0 +1,45 @@
+SUCHISMITA DAS
+Kolkata, India
+30942724036.bca@ticollege.org
+GitHub: https://github.com/Suchismita4Das
+
+PROFILE
+Hardworking and enthusiastic third-year Bachelor of Computer Applications
+(BCA) student with an interest in computer science and technology. Enjoys
+improving programming and problem-solving skills, learning new technologies,
+and developing technical and professional skills.
+
+EDUCATION
+Bachelor of Computer Applications
+Techno Main Salt Lake
+Currently pursuing the 5th semester
+
+Higher Secondary / 12th Boards
+Completed in 2024
+
+PROJECTS
+Weather API — Responsive app showing current weather conditions, temperature,
+humidity, and wind speed.
+GitHub: https://github.com/Suchismita4Das/Weather-API
+Live demo: https://weather-api-gray-eta.vercel.app
+
+Calculator — Responsive, dark-themed calculator built from scratch.
+GitHub: https://github.com/Suchismita4Das/Calculator
+Live demo: https://calculator-phi-two-79.vercel.app
+
+MediLink — PHP and MySQL application for QR-linked medical documents,
+emergency information, verification, and patient timelines.
+GitHub: https://github.com/Suchismita4Das/MediLink
+
+SKILLS
+Java — Object-oriented programming foundations
+Python — Programming and problem-solving practice
+C Programming — Core programming and logical thinking
+Data Structures & Algorithms
+MySQL
+PHP
+DBMS
+HTML
+CSS
+JavaScript
+Continuous learning — Exploring new technologies and ideas
