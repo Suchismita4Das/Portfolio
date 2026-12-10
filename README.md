@@ -211,8 +211,6 @@ The portfolio is deployed using **Vercel**.
 
 ###  Designed with passion. Built with code.
 
-**If you like this project, don't forget to give it a **
-
-[ Back to Top](#-suchismita-portfolio)
+**If you like this project, don't forget to give it a STAR**
 
 </div>
